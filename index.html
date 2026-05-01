@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Static Page Template</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Static Page Template home">Hermes Studio</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-cta" data-demo-button>Request demo</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Deploy-ready static site</span>
+          <h1>Static Page Template for your next launch</h1>
+          <p class="hero-copy">
+            A clean, fast landing page starter with Vercel-inspired typography,
+            shadow-borders, and a tiny JavaScript enhancement. It is ready to publish
+            anywhere that serves plain HTML, CSS, and JavaScript.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Start with this template</a>
+            <a class="button button-secondary" href="#features">Explore sections</a>
+          </div>
+        </div>
+        <aside class="hero-card card" aria-label="Launch stack summary">
+          <p class="mono-label">Launch stack</p>
+          <ul>
+            <li>Plain HTML structure</li>
+            <li>Modern responsive CSS</li>
+            <li>Small enhancement script</li>
+            <li>Ready for Surge and GitHub Pages</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="workflow" class="section workflow-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Workflow</span>
+          <h2>Develop. Preview. Ship.</h2>
+        </div>
+        <div class="workflow">
+          <article class="card workflow-card develop">
+            <p class="mono-label">Develop</p>
+            <h3>Edit locally</h3>
+            <p>Change copy, sections, and styles in simple files without a framework or build step.</p>
+          </article>
+          <article class="card workflow-card preview">
+            <p class="mono-label">Preview</p>
+            <h3>Check the page</h3>
+            <p>Open it in any browser or serve it locally before sending it to a public host.</p>
+          </article>
+          <article class="card workflow-card ship">
+            <p class="mono-label">Ship</p>
+            <h3>Publish instantly</h3>
+            <p>Deploy to Surge, GitHub Pages, Netlify, or any static hosting provider.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Features</span>
+          <h2>Everything you need to start quickly</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Responsive layout</h3>
+            <p>Built to look good on mobile, tablet, and desktop without extra dependencies.</p>
+          </article>
+          <article class="card">
+            <h3>Simple customization</h3>
+            <p>Swap copy, colors, and sections while keeping the structure easy to understand.</p>
+          </article>
+          <article class="card">
+            <h3>Deployment-ready</h3>
+            <p>Works as a plain static site, ideal for free hosting and quick public previews.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact card">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2>Ready to publish</h2>
+          <p>Use this section for a form, CTA, waitlist link, or direct email address.</p>
+          <p class="deploy-meta">Last opened: <span id="deploy-stamp">loading…</span></p>
+        </div>
+        <button class="button button-primary" data-demo-button>Request demo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>© <span id="year"></span> Hermes Studio. Built as a static template.</p>
+      <p class="mono-label">HTML · CSS · JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
